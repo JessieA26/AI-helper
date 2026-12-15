@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NCCU School Helper AI · 政大校園小幫手</title>
+  <style>
+    :root {
+      --navy: #162353;
+      --navy-dark: #0f183a;
+      --bg: #f4f6fa;
+      --card-bg: #ffffff;
+      --soft-tint: #eef3fb;
+      --border: #dfe5f0;
+      --text: #1b2232;
+      --muted: #647087;
+      --accent-gold: #e6b84c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 12px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .app-shell {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Header Banner */
+    .header-banner {
+      background: linear-gradient(135deg, var(--navy-dark), var(--navy));
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 6px 18px rgba(22, 35, 83, 0.14);
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .crest-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 13px;
+      display: grid;
+      place-items: center;
+      border: 2px solid var(--accent-gold);
+      flex-shrink: 0;
+    }
+
+    .header-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .header-subtitle {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      color: #d6deef;
+    }
+
+    .mascot-badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      font-size: 26px;
+      border: 3px solid var(--accent-gold);
+      flex-shrink: 0;
+    }
+
+    /* Cards */
+    .card {
+      margin-top: 14px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      box-shadow: 0 2px 8px rgba(22, 35, 83, 0.04);
+    }
+
+    .card p {
+      margin: 0 0 8px;
+      font-size: 14px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .bilingual-sub {
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    /* Chat Box */
+    .key-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .key-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 8px 12px;
+      border: 1px solid #cfd8e8;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    .btn-primary {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-dark);
+    }
+
+    .chat-log {
+      max-height: 300px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .chat-bubble {
+      padding: 10px 13px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      white-space: pre-wrap;
+      border: 1px solid var(--border);
+    }
+
+    .chat-bubble.user {
+      background: var(--soft-tint);
+      align-self: flex-end;
+      max-width: 88%;
+    }
+
+    .chat-bubble.assistant {
+      background: #f8fafd;
+      align-self: flex-start;
+      max-width: 95%;
+    }
+
+    .chat-form {
+      display: flex;
+      gap: 8px;
+    }
+
+    .chat-input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1.5px solid #cfd8e8;
+      border-radius: 999px;
+      font-size: 13.5px;
+    }
+
+    .chat-input:focus,
+    .key-input:focus {
+      outline: none;
+      border-color: var(--navy);
+    }
+
+    .send-btn {
+      padding: 0 20px;
+      border: none;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .send-btn:hover {
+      background: var(--navy-dark);
+    }
+
+    /* Popular Questions */
+    .section-heading {
+      margin: 18px 0 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .popular-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 14px;
+    }
+
+    @media (max-width: 600px) {
+      .popular-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .q-btn {
+      background: var(--card-bg);
+      border: 1.5px solid #cfd8e8;
+      border-radius: 999px;
+      padding: 9px 16px;
+      text-align: center;
+      cursor: pointer;
+      color: var(--text);
+      transition: all 0.15s ease;
+    }
+
+    .q-btn:hover,
+    .q-btn.active {
+      border-color: var(--navy);
+      background: var(--soft-tint);
+    }
+
+    .q-en {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .q-zh {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Quick Answer Box */
+    .answer-box {
+      display: none;
+      margin-top: 14px;
+      background: var(--soft-tint);
+      border: 1px solid #c9d6ec;
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+    }
+
+    .answer-box.visible {
+      display: block;
+    }
+
+    /* Sources List */
+    .sources-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .source-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      box-shadow: 0 2px 6px rgba(22, 35, 83, 0.03);
+    }
+
+    .source-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .source-meta {
+      margin: 4px 0 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .lang-pill {
+      display: inline-block;
+      background: #eef1f6;
+      color: #49546b;
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .source-excerpt {
+      margin: 0 0 10px;
+      font-size: 13px;
+      color: #2b3445;
+    }
+
+    .source-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--navy);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .action-btn:hover {
+      background: var(--navy-dark);
+    }
+
+    /* Footer */
+    .footer-note {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Banner -->
+    <header class="header-banner">
+      <div class="header-left">
+        <div class="crest-badge">NCCU</div>
+        <div>
+          <h1 class="header-title">NCCU School Helper AI</h1>
+          <p class="header-subtitle">Your 24/7 guide to NCCU rules, scholarships, dorms and fees · 政大校園小幫手</p>
+        </div>
+      </div>
+      <div class="mascot-badge" aria-hidden="true">🎓</div>
+    </header>
+
+    <!-- Greeting Card -->
+    <section class="card">
+      <p>👋 Hi, welcome to NCCU School Helper AI! ✨ Do you need help?</p>
+      <p class="bilingual-sub">你好，歡迎使用政大校園小幫手！需要什麼協助嗎？</p>
+      <p style="margin-top: 10px;">Ask me about scholarships, dormitories, fees, course selection or graduation, or tap a popular question below.</p>
+      <p class="bilingual-sub">你可以問我獎學金、宿舍、學雜費、選課、畢業等問題，也可以點下方的常見問題。</p>
+    </section>
+
+    <!-- Interactive AI Chat Card -->
+    <section class="card" id="chat-section">
+      <div class="key-row">
+        <input
+          id="api-key-input"
+          class="key-input"
+          type="password"
+          placeholder="Paste Gemini API Key (saved only in your browser)"
+        />
+        <button id="save-key-btn" class="btn-primary" type="button">Save Key</button>
+      </div>
+
+      <div id="chat-log" class="chat-log"></div>
+
+      <form id="chat-form" class="chat-form">
+        <input
+          id="chat-input"
+          class="chat-input"
+          type="text"
+          placeholder="Ask about NCCU grades, courses, dorms, fees... 問我政大成績、選課、宿舍、學雜費"
+          required
+        />
+        <button class="send-btn" type="submit">Send</button>
+      </form>
+    </section>
+
+    <!-- Popular Questions -->
+    <div class="section-heading">Popular questions · 常見問題</div>
+    <div class="popular-grid" id="popular-questions"></div>
+
+    <div class="answer-box" id="answer-box"></div>
+
+    <!-- Sources Section -->
+    <div class="section-heading">📚 Sources · 參考來源</div>
+    <div class="sources-list" id="sources-list"></div>
+
+    <!-- Footer Disclaimer -->
+    <footer class="footer-note">
+      <div>Unofficial student project. Not operated by or affiliated with National Chengchi University. AI answers are for reference only, so please check the official pages.</div>
+      <div>非政大官方服務，為學生專題作品。答案僅供參考，請以學校官方公告為準。</div>
+      <div>Need a person? 需要真人協助？ Office of Academic Affairs 教務處 / Office of Student Affairs 學務處</div>
+    </footer>
+  </div>
+
+  <script>
+    const POPULAR_QUESTIONS = [
+      {
+        id: "q_scholarships",
+        en: "What scholarships are provided?",
+        zh: "有哪些獎學金？",
+        answerEn: "NCCU offers scholarships for international students (OIC), master's programs (IMPIS), overseas Chinese students (OSA), and on-campus financial/emergency aid.",
+        answerZh: "政大提供國際生獎學金（國際處）、碩士學程獎學金、僑生獎助學金（學務處）及校內獎助學金與急難救助。",
+        matchIds: ["scholarship_international", "scholarship_master", "scholarship_overseas_chinese_new", "financial_aid_on_campus"]
+      },
+      {
+        id: "q_dorms",
+        en: "Dormitory information",
+        zh: "宿舍資訊",
+        answerEn: "Check undergraduate or master's dormitory applications, dorm handbooks, fee/bed dimensions, dorm photos, and dormitory network registration.",
+        answerZh: "可查看學士班／碩博士班宿舍申請、宿舍手冊、費用與床位尺寸、宿舍照片及宿舍網路註冊說明。",
+        matchIds: ["dorm_apply_bachelor", "dorm_apply_master", "dorm_handbook", "dorm_fees_and_bed_dimensions", "dorm_network_register"]
+      },
+      {
+        id: "q_fee_amount",
+        en: "How much is the school fee?",
+        zh: "學雜費是多少？",
+        answerEn: "Tuition and miscellaneous fees vary by degree level, college/department, and program. Check the official Tuition & Miscellaneous Fees section.",
+        answerZh: "學雜費依學制、學院系所與學程而有所不同，請至學雜費專區查詢最新標準。",
+        matchIds: ["tuition_misc_fees", "registration_and_payment"]
+      },
+      {
+        id: "q_fee_where",
+        en: "Where do I pay the school fee?",
+        zh: "學雜費要在哪裡繳？",
+        answerEn: "Use the Registration & Fee Payment guide and iNCCU portal to download your bill and view available payment channels.",
+        answerZh: "請至「繳費註冊」專區與 iNCCU 校務系統查看繳費單與可用繳費管道。",
+        matchIds: ["registration_and_payment", "tuition_misc_fees", "inccu_portal"]
+      }
+    ];
+
+    const SOURCE_PREVIEWS = {
+      tuition_misc_fees: {
+        typeLabel: "Web page / text 網頁或文字檔",
+        langNote: "中文原文 · English translated by AI 英文由 AI 翻譯",
+        excerpt: "“學雜費繳費方式：可至銀行、便利商店或網路繳費。Tuition and miscellaneous fees info for undergraduates, graduates, and other programs...”"
+      },
+      dorm_handbook: {
+        typeLabel: "PDF 手冊 · Page 頁 3",
+        langNote: "English original · 中文由 AI 翻譯 Chinese translated by AI",
+        excerpt: "“Dormitory applicants must follow the check-in schedule and residence rules in this handbook....”"
+      },
+      course_withdrawal_procedure: {
+        typeLabel: "Web page / procedure 網頁或流程說明",
+        langNote: "中英雙語整理 Bilingual guide",
+        excerpt: "“Withdrawal: print the form, get the professor's signature, submit to Registration Section. 退課：列印申請單請授課教師簽名後送交註冊組。”"
+      },
+      scholarship_international: {
+        typeLabel: "Web page / text 網頁或文字檔",
+        langNote: "官方公告 Official listing",
+        excerpt: "“Scholarship opportunities and application information for international students at NCCU....”"
+      }
+    };
+
+    let allSources = [];
+    let chatHistory = [];
+
+    function renderPopularQuestions() {
+      const container = document.getElementById("popular-questions");
+      container.innerHTML = POPULAR_QUESTIONS.map((q) => `
+        <button class="q-btn" data-qid="${q.id}" type="button">
+          <span class="q-en">${q.en}</span>
+          <span class="q-zh">${q.zh}</span>
+        </button>
+      `).join("");
+
+      container.addEventListener("click", (e) => {
+        const btn = e.target.closest(".q-btn");
+        if (!btn) return;
+        const q = POPULAR_QUESTIONS.find((item) => item.id === btn.dataset.qid);
+        if (!q) return;
+
+        document.querySelectorAll(".q-btn").forEach((el) => el.classList.remove("active"));
+        btn.classList.add("active");
+
+        const box = document.getElementById("answer-box");
+        box.innerHTML = `
+          <p style="margin: 0 0 6px;"><strong>${q.en}</strong> — ${q.answerEn}</p>
+          <p style="margin: 0; color: var(--muted);"><strong>${q.zh}</strong> — ${q.answerZh}</p>
+        `;
+        box.classList.add("visible");
+
+        const filtered = allSources.filter((s) => q.matchIds.includes(s.id));
+        renderSources(filtered.length ? filtered : allSources.slice(0, 5));
+      });
+    }
+
+    function renderSources(list) {
+      const container = document.getElementById("sources-list");
+      if (!list.length) {
+        container.innerHTML = `<div class="source-card">No matching sources found.</div>`;
+        return;
+      }
+
+      container.innerHTML = list.map((src) => {
+        const preview = SOURCE_PREVIEWS[src.id] || {
+          typeLabel: "Web page / text 網頁或文字檔",
+          langNote: src.fallback_translate_from_zh ? "中文原文 · English translated by AI 英文由 AI 翻譯" : "Bilingual / Official link 官方連結",
+          excerpt: src.notes ? `“${src.notes}”` : `“${src.title_en} · ${src.title_zh}”`
+        };
+
+        const buttons = [];
+        if (src.url_en) {
+          buttons.push(`<a class="action-btn" href="${src.url_en}" target="_blank" rel="noopener noreferrer">Official page 官方頁面 ↗</a>`);
+        }
+        if (src.url_zh && src.url_zh !== src.url_en) {
+          buttons.push(`<a class="action-btn" href="${src.url_zh}" target="_blank" rel="noopener noreferrer">中文頁面 ↗</a>`);
+        }
+
+        return `
+          <article class="source-card">
+            <h3 class="source-title">${src.title_en} · ${src.title_zh}</h3>
+            <div class="source-meta">${preview.typeLabel}</div>
+            <div class="lang-pill">${preview.langNote}</div>
+            <p class="source-excerpt">${preview.excerpt}</p>
+            <div class="source-actions">${buttons.join("")}</div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    /* Chat Logic */
+    const keyInput = document.getElementById("api-key-input");
+    const saveKeyBtn = document.getElementById("save-key-btn");
+    const chatForm = document.getElementById("chat-form");
+    const chatInput = document.getElementById("chat-input");
+    const chatLog = document.getElementById("chat-log");
+
+    keyInput.value = localStorage.getItem("nccu_helper_api_key") || "";
+
+    saveKeyBtn.addEventListener("click", () => {
+      localStorage.setItem("nccu_helper_api_key", keyInput.value.trim());
+      appendMessage("assistant", "API key saved in this browser. Ask your question! / 金鑰已儲存在此瀏覽器，請輸入問題！");
+    });
+
+    function appendMessage(role, text) {
+      const bubble = document.createElement("div");
+      bubble.className = `chat-bubble ${role}`;
+      bubble.textContent = (role === "user" ? "You: " : "Helper AI: ") + text;
+      chatLog.appendChild(bubble);
+      chatLog.scrollTop = chatLog.scrollHeight;
+      return bubble;
+    }
+
+    function filterSourcesForQuery(queryText) {
+      const q = queryText.toLowerCase();
+      const scored = allSources
+        .map((src) => {
+          const haystack = `${src.id} ${src.category || ""} ${src.title_en || ""} ${src.title_zh || ""} ${src.notes || ""}`.toLowerCase();
+          const words = q.split(/\s+/).filter((w) => w.length > 1);
+          let score = 0;
+          words.forEach((w) => {
+            if (haystack.includes(w)) score += 1;
+          });
+          return { src, score };
+        })
+        .filter((item) => item.score > 0)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 5)
+        .map((item) => item.src);
+
+      if (scored.length) {
+        renderSources(scored);
+      }
+    }
+
+    chatForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const promptText = chatInput.value.trim();
+      const apiKey = (keyInput.value || localStorage.getItem("nccu_helper_api_key") || "").trim();
+      if (!promptText) return;
+
+      appendMessage("user", promptText);
+      chatInput.value = "";
+      filterSourcesForQuery(promptText);
+
+      if (!apiKey) {
+        appendMessage("assistant", "Please enter and save a Gemini API key first so the chat can connect. / 請先在上方輸入並儲存 Gemini API Key。");
+        return;
+      }
+
+      const pendingBubble = appendMessage("assistant", "Thinking... 思考中...");
+
+      const systemInstruction =
+        `You are NCCU School Helper AI (政大校園小幫手). ` +
+        `Reply in the user's language (include bilingual English + Traditional Chinese key terms when helpful). ` +
+        `Use ONLY the provided sources JSON and notes to answer, include relevant official URLs from the sources, ` +
+        `and translate Chinese rules into English if fallback_translate_from_zh is true. Never invent rules or links.\n` +
+        `Sources: ${JSON.stringify(allSources)}`;
+
+      chatHistory.push({ role: "user", parts: [{ text: promptText }] });
+
+      try {
+        const resp = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent?key=${encodeURIComponent(apiKey)}`,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              system_instruction: { parts: [{ text: systemInstruction }] },
+              contents: chatHistory
+            })
+          }
+        );
+        const data = await resp.json();
+        const reply =
+          data?.candidates?.[0]?.content?.parts?.[0]?.text ||
+          data?.error?.message ||
+          "No response received.";
+        pendingBubble.textContent = "Helper AI: " + reply;
+        if (data?.candidates?.[0]?.content?.parts?.[0]?.text) {
+          chatHistory.push({ role: "model", parts: [{ text: reply }] });
+        } else {
+          chatHistory.pop();
+        }
+      } catch (err) {
+        chatHistory.pop();
+        pendingBubble.textContent = "Helper AI: Connection error — " + err.message;
+      }
+    });
+
+    async function init() {
+      renderPopularQuestions();
+      try {
+        const res = await fetch("./sources.json");
+        const data = await res.json();
+        allSources = Array.isArray(data.sources) ? data.sources : [];
+        const featuredIds = [
+          "tuition_misc_fees",
+          "dorm_handbook",
+          "course_withdrawal_procedure",
+          "scholarship_international",
+          "inccu_portal"
+        ];
+        const featured = featuredIds
+          .map((id) => allSources.find((s) => s.id === id))
+          .filter(Boolean);
+        renderSources(featured.length ? featured : allSources.slice(0, 5));
+      } catch (err) {
+        document.getElementById("sources-list").innerHTML = `
+          <div class="source-card">
+            Could not load <code>sources.json</code>. Make sure both <code>index.html</code> and <code>sources.json</code> are in the same GitHub repository folder.
+          </div>
+        `;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
