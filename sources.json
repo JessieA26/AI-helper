@@ -1,0 +1,381 @@
+{
+  "sources": [
+    {
+      "id": "scholarship_international",
+      "category": "scholarships_and_aid",
+      "title_en": "Scholarship for International Students List",
+      "title_zh": "國際學生獎學金一覽",
+      "url_en": "https://oic.nccu.edu.tw/Post/1074",
+      "url_zh": "https://oic.nccu.edu.tw/Post/1074",
+      "fallback_translate_from_zh": false
+    },
+    {
+      "id": "scholarship_master",
+      "category": "scholarships_and_aid",
+      "title_en": "Scholarship for Master Program (IMPIS)",
+      "title_zh": "碩士學程獎學金（IMPIS）",
+      "url_en": "https://impis.nccu.edu.tw/eng/PageDoc?fid=10736",
+      "url_zh": null,
+      "fallback_translate_from_zh": false
+    },
+    {
+      "id": "scholarship_overseas_chinese_new",
+      "category": "scholarships_and_aid",
+      "title_en": "Scholarship for Overseas Chinese Students (New Students)",
+      "title_zh": "新僑生入學專區－獎助學金",
+      "url_en": null,
+      "url_zh": "https://osa.nccu.edu.tw/tw/生活事務暨僑生輔導組/僑生輔導業務/新僑生入學專區/獎助學金-新僑生入學專區",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "scholarship_overseas_chinese_general",
+      "category": "scholarships_and_aid",
+      "title_en": "Overseas Chinese Student Advising & Scholarships",
+      "title_zh": "僑生輔導業務專區",
+      "url_en": null,
+      "url_zh": "https://osa.nccu.edu.tw/tw/?Itemid=222/",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "financial_aid_on_campus",
+      "category": "scholarships_and_aid",
+      "title_en": "On-Campus Financial Aid & Emergency Aid Application",
+      "title_zh": "校內獎助學金申請流程／急難救助金",
+      "url_en": null,
+      "url_zh": "https://osa.nccu.edu.tw/tw/生活事務暨僑生輔導組/學生助學措施/獎助學金/校內獎助學金申請流程",
+      "fallback_translate_from_zh": false,
+      "unverified_url_en": "https://osa.nccu.edu.tw/gb/life-guidance-and-overseas-chinese-student-advising-section/13597-student-emergency-financial-aid-application"
+    },
+    {
+      "id": "dorm_apply_bachelor",
+      "category": "dormitory_and_housing",
+      "title_en": "Dormitory Application (Bachelor)",
+      "title_zh": "學士班宿舍申請",
+      "url_en": null,
+      "url_zh": "https://aca.nccu.edu.tw/zh/學士班/宿舍申請-2",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "dorm_apply_master",
+      "category": "dormitory_and_housing",
+      "title_en": "Dormitory Application (Master & PhD)",
+      "title_zh": "碩博士班宿舍申請",
+      "url_en": null,
+      "url_zh": "https://aca.nccu.edu.tw/zh/碩博士班/宿舍申請",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "dorm_handbook",
+      "category": "dormitory_and_housing",
+      "title_en": "NCCU Dormitory Handbook",
+      "title_zh": "政大宿舍手冊",
+      "url_en": "https://osa.nccu.edu.tw/files/5059249356afbace466630.pdf",
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "unverified_url_zh": "https://osa.nccu.edu.tw/files/200367016a87c7dcc0182.pdf"
+    },
+    {
+      "id": "dorm_fees_and_bed_dimensions",
+      "category": "dormitory_and_housing",
+      "title_en": "Dormitory Fees and Bed Dimensions",
+      "title_zh": "宿舍費用及床位尺寸資訊",
+      "url_en": null,
+      "url_zh": null,
+      "fallback_translate_from_zh": true,
+      "unverified_url_zh": "https://osa.nccu.edu.tw/tw/住宿輔導組/宿舍申請與床位資訊/宿舍費用及床位尺寸資訊"
+    },
+    {
+      "id": "dorm_photos",
+      "category": "dormitory_and_housing",
+      "title_en": "Dormitory Photos",
+      "title_zh": "各宿舍照片",
+      "url_en": null,
+      "url_zh": "https://osa.nccu.edu.tw/tw/住宿輔導組/宿舍場地導覽與參訪申請/各宿舍照片/category/1-宿舍",
+      "fallback_translate_from_zh": true,
+      "fetch": false
+    },
+    {
+      "id": "dorm_network_register",
+      "category": "dormitory_and_housing",
+      "title_en": "Register Dormitory Network",
+      "title_zh": "宿舍網路註冊（電腦中心）",
+      "url_en": "https://cc.nccu.edu.tw/p/406-1001-1032,r13.php?Lang=en",
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "notes": "Dormitory network: register your computer's network card (MAC address) to get a Dorm Net IP, then set that IP on Windows 10 or macOS. Campus Wi-Fi uses the SSID 'nccu-wifi' with your NCCU email account. For rules about personal network devices such as your own Wi-Fi router, check the Regulation section on the Computer Center page or contact the dormitory network repair line listed there.",
+      "unverified_url_zh": "https://cc.nccu.edu.tw/index.php?Lang=zh-tw",
+      "notes_zh": "宿舍網路：先登記電腦網卡的 MAC 位址以取得宿網 IP，再在 Windows 10 或 macOS 設定該 IP。校園無線網路為 SSID「nccu-wifi」，使用政大電子郵件帳號登入。若想使用自己的 Wi-Fi 分享器等個人網路設備，請查看電算中心網頁的「規定」部分，或洽網頁上列出的宿網報修專線。"
+    },
+    {
+      "id": "tuition_misc_fees",
+      "category": "fees_and_registration",
+      "title_en": "Tuition & Miscellaneous Fees (Undergraduate, Graduate, Other)",
+      "title_zh": "學雜費專區",
+      "url_en": "https://aca.nccu.edu.tw/zh/服務項目/學雜費專區/學雜費專區",
+      "url_zh": "https://aca.nccu.edu.tw/zh/服務項目/學雜費專區/學雜費專區",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "registration_and_payment",
+      "category": "fees_and_registration",
+      "title_en": "Registration & Fee Payment (Master & Doctor)",
+      "title_zh": "註冊繳費（碩博士班）",
+      "url_en": null,
+      "url_zh": "https://aca.nccu.edu.tw/zh/碩博士班/註冊繳費-碩博士班",
+      "fallback_translate_from_zh": true,
+      "unverified_url_en": "https://aca.nccu.edu.tw/en/services/registration/registration",
+      "unverified_url_zh": "https://aca.nccu.edu.tw/zh/服務項目/註冊_/繳費註冊"
+    },
+    {
+      "id": "grades_and_ranking",
+      "category": "grades_and_records",
+      "title_en": "Checking Grades and Semester Rankings",
+      "title_zh": "成績查詢／排名",
+      "url_en": "https://aca.nccu.edu.tw/en/services/grades-and-credit-exemption/checking-grades-and-semester-rankings",
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "app_path": "行動政大 app -> NAMI -> 成績查看 (Online Mark Inquiry)",
+      "unverified_url_zh": "https://aca.nccu.edu.tw/zh/服務項目/成績-抵免/成績查詢-排名",
+      "notes_zh": "手機查成績：行動政大 App → NAMI → 成績查看（線上成績查詢）。"
+    },
+    {
+      "id": "credit_transfer",
+      "category": "grades_and_records",
+      "title_en": "Credit Exemption / Transfer (Bachelor, Master & Doctor)",
+      "title_zh": "學分抵免（含新生及出國）",
+      "url_en": null,
+      "url_zh": "https://aca.nccu.edu.tw/zh/服務項目/成績-抵免/學分抵免（含新生及出國）-整合",
+      "fallback_translate_from_zh": false,
+      "unverified_url_en": "https://aca.nccu.edu.tw/en/services/grades-and-credit-exemption/credit-exemption"
+    },
+    {
+      "id": "e_transcripts",
+      "category": "grades_and_records",
+      "title_en": "E-Transcripts & Certificate Application",
+      "title_zh": "電子成績單／證件申請",
+      "url_en": null,
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "unverified_url_en": "https://aca.nccu.edu.tw/en/services/student-id-certificate-application/e-transcripts"
+    },
+    {
+      "id": "inccu_portal",
+      "category": "portals_and_calendars",
+      "title_en": "iNCCU Portal",
+      "title_zh": "iNCCU 愛政大校務系統",
+      "url_en": "https://i.nccu.edu.tw/Login.aspx?ReturnUrl=%2fHome.aspx",
+      "url_zh": "https://i.nccu.edu.tw/Login.aspx?ReturnUrl=%2fHome.aspx",
+      "fallback_translate_from_zh": false,
+      "fetch": false
+    },
+    {
+      "id": "academic_calendar",
+      "category": "portals_and_calendars",
+      "title_en": "NCCU Academic Calendar",
+      "title_zh": "政大行事曆",
+      "url_en": "https://www.nccu.edu.tw/p/426-1000-14.php?Lang=en",
+      "url_zh": "https://www.nccu.edu.tw/p/426-1000-14.php?Lang=zh-tw#gsc.tab=0",
+      "fallback_translate_from_zh": false
+    },
+    {
+      "id": "course_selection_guidelines",
+      "category": "courses",
+      "title_en": "Student Course Selection Guidelines",
+      "title_zh": "選課須知與相關資訊",
+      "url_en": "https://aca.nccu.edu.tw/download/course/National%20Chengchi%20University%20Student%20Course%20Selection%20Guidelines.pdf",
+      "url_zh": "https://aca.nccu.edu.tw/zh/服務項目/選課?view=default",
+      "fallback_translate_from_zh": false
+    },
+    {
+      "id": "course_selection_system",
+      "category": "courses",
+      "title_en": "Course Selection System",
+      "title_zh": "選課系統",
+      "url_en": "https://selectcourse.nccu.edu.tw/RegCourseMVC",
+      "url_zh": "https://selectcourse.nccu.edu.tw/RegCourseMVC",
+      "fallback_translate_from_zh": false,
+      "fetch": false
+    },
+    {
+      "id": "course_search_qrysub",
+      "category": "courses",
+      "title_en": "Course Search (Class, Professor Name, etc.)",
+      "title_zh": "課程查詢系統 (qrysub)",
+      "url_en": "https://qrysub.nccu.edu.tw",
+      "url_zh": "https://qrysub.nccu.edu.tw",
+      "fallback_translate_from_zh": false,
+      "fetch": false
+    },
+    {
+      "id": "required_courses_query",
+      "category": "courses",
+      "title_en": "Required Courses Query (Bachelor, Master & Doctor)",
+      "title_zh": "必修科目表查詢",
+      "url_en": null,
+      "url_zh": "https://aca.nccu.edu.tw/zh/服務項目/課程相關資訊/必修科目表查詢2",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "manual_add_form_toolkit",
+      "category": "courses",
+      "title_en": "Manual Course Add Signing Form (NCCU Toolkit)",
+      "title_zh": "加簽單產生器（NCCU Toolkit）",
+      "url_en": "https://nccutoolkit.com/signing-form",
+      "url_zh": "https://nccutoolkit.com/signing-form",
+      "fallback_translate_from_zh": false,
+      "notes": "Check qrysub -> 更多 (More) -> 選課設定 (Course Selection Settings) to see if manual add is open. Attend the first class: (1) Professor collects Name, Major, and Student ID on a sheet and adds you directly in the system, OR (2) Print the manual add form (加簽單) from nccutoolkit.com/signing-form, get the professor's signature, and submit it to the department office (系辦) offering the course.",
+      "notes_zh": "先到課程查詢系統 qrysub →「更多」→「選課設定」，確認老師是否開放人工加簽。第一堂課到教室找老師，有兩種方式：(1) 老師會發一張紙，請你寫下姓名、系級與學號，老師直接在系統中幫你加選；(2) 到 https://nccutoolkit.com/signing-form 列印加簽單，請老師簽名後，繳交至該老師所屬的系所（例如老師屬於企管系，就交給企管系辦）。",
+      "fetch": false
+    },
+    {
+      "id": "course_withdrawal_procedure",
+      "category": "courses",
+      "title_en": "Course Withdrawal Procedure",
+      "title_zh": "退課／停修流程（俗稱推課）",
+      "url_en": null,
+      "url_zh": "https://selectcourse.nccu.edu.tw/RegCourseMVC",
+      "fallback_translate_from_zh": false,
+      "notes": "Log in to the NCCU Course Selection System (選課系統) -> print the withdrawal form for the course you want to drop (列印停修／退課申請單) -> bring it to the professor for signature (請授課教師簽名) -> submit the signed form to the Registration Section (繳交至教務處註冊組).",
+      "unverified_url_en": "https://aca.nccu.edu.tw/en/services/course-selection/course-withdrawal",
+      "notes_zh": "登入選課系統 → 列印要退（停修）的課程申請單 → 拿給授課老師簽名 → 簽名後繳交至教務處註冊組。",
+      "fetch": false
+    },
+    {
+      "id": "double_major_bachelor",
+      "category": "programs_and_exchange",
+      "title_en": "Double Major / Minor (Bachelor)",
+      "title_zh": "學士班雙主修／輔系",
+      "url_en": null,
+      "url_zh": "https://aca.nccu.edu.tw/zh/服務項目/雙主修-輔系-學程/學士班雙修輔系-■雙主修輔系-整合",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "double_major_grad",
+      "category": "programs_and_exchange",
+      "title_en": "Double Major / Minor (Master & Doctor)",
+      "title_zh": "碩博士班雙主修／輔系",
+      "url_en": null,
+      "url_zh": "https://aca.nccu.edu.tw/zh/服務項目/雙主修-輔系-學程/碩博士班雙修輔系",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "exchange_info",
+      "category": "programs_and_exchange",
+      "title_en": "Outbound Exchange Program Information",
+      "title_zh": "出國交換資訊",
+      "url_en": "https://outbound.nccu.edu.tw",
+      "url_zh": "https://outbound.nccu.edu.tw",
+      "fallback_translate_from_zh": false
+    },
+    {
+      "id": "exchange_partner_list",
+      "category": "programs_and_exchange",
+      "title_en": "Exchange Partner University List",
+      "title_zh": "學校交換名單",
+      "url_en": "https://outbound.nccu.edu.tw/page/4",
+      "url_zh": "https://outbound.nccu.edu.tw/page/4",
+      "fallback_translate_from_zh": false
+    },
+    {
+      "id": "graduation_bachelor",
+      "category": "graduation_and_status",
+      "title_en": "Graduation and Departure Procedure (Bachelor)",
+      "title_zh": "學士班畢業與離校流程",
+      "url_en": "https://aca.nccu.edu.tw/en/services/bachelor-s-degree-graduation-and-departure-procedures/bachelor’s-degree-graduation",
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "unverified_url_zh": "https://aca.nccu.edu.tw/zh/服務項目/學士班畢業/離校流程"
+    },
+    {
+      "id": "graduation_master_doctor",
+      "category": "graduation_and_status",
+      "title_en": "Graduation and Departure Procedure (Master & Doctor)",
+      "title_zh": "碩博士班畢業與離校規定",
+      "url_en": "https://aca.nccu.edu.tw/en/content-personalization/bachelor-s-degree-students/graduation-and-departure-procedures/master-and-doctor?view=default",
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "unverified_url_zh": "https://aca.nccu.edu.tw/zh/服務項目/碩博班畢業/離校規定"
+    },
+    {
+      "id": "early_graduation",
+      "category": "graduation_and_status",
+      "title_en": "Early Graduation (Bachelor)",
+      "title_zh": "提前畢業",
+      "url_en": null,
+      "url_zh": "https://aca.nccu.edu.tw/zh/服務項目/學士班畢業/提前畢業",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "leave_of_absence",
+      "category": "graduation_and_status",
+      "title_en": "Leave of Absence / Retainment of Student Status",
+      "title_zh": "休學／保留學籍／提前復學",
+      "url_en": null,
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "unverified_url_en": "https://aca.nccu.edu.tw/en/services/changes-in-student-status/leave-of-absence-retainment-of-student-status-early-recommence-of-study"
+    },
+    {
+      "id": "withdrawal",
+      "category": "graduation_and_status",
+      "title_en": "Withdrawal from School",
+      "title_zh": "自請退學",
+      "url_en": "https://aca.nccu.edu.tw/en/services/changes-in-student-status/withdrawal",
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "unverified_url_zh": "https://aca.nccu.edu.tw/zh/服務項目/學籍/自請退學"
+    },
+    {
+      "id": "refund_withdrawal_leave",
+      "category": "fees_and_registration",
+      "title_en": "Tuition Refund Standards (Leave of Absence / Withdrawal)",
+      "title_zh": "休(退)學退費標準",
+      "url_en": null,
+      "url_zh": "https://osa.nccu.edu.tw/tw/生活事務暨僑生輔導組/學生生活事務/休退學暨研究生畢業退費/休-退-學退費標準",
+      "fallback_translate_from_zh": true
+    },
+    {
+      "id": "career_services",
+      "category": "student_support",
+      "title_en": "Career Development & Company Job Openings",
+      "title_zh": "職涯發展中心／企業徵才",
+      "url_en": "https://cd.nccu.edu.tw",
+      "url_zh": "https://cd.nccu.edu.tw",
+      "fallback_translate_from_zh": false,
+      "fetch": false
+    },
+    {
+      "id": "counseling_service",
+      "category": "student_support",
+      "title_en": "Student Counseling Services",
+      "title_zh": "身心健康中心／諮商輔導服務",
+      "url_en": null,
+      "url_zh": "https://osa.nccu.edu.tw/tw/?Itemid=399",
+      "fallback_translate_from_zh": false,
+      "unverified_url_en": "https://osa.nccu.edu.tw/gb/physical-and-mental-health-center/counseling-services"
+    },
+    {
+      "id": "nccu_app_shortcuts",
+      "category": "portals_and_calendars",
+      "title_en": "NCCU Mobile App Shortcuts (Grades, Leave Inquiry, Timetable)",
+      "title_zh": "行動政大 App 常用功能（成績查看、學生請假、我的課表）",
+      "url_en": null,
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "notes": "1. Check semester grades (成績查看): 行動政大 app -> NAMI -> 成績查看 (Online Mark Inquiry). 2. Student leave request (學生請假): 行動政大 app -> NAMI -> 學生請假 (Leave Inquiry Facility) -> fill out required details. 3. Class timetable (課表): 行動政大 app -> 我的課表.",
+      "notes_zh": "1. 查學期成績：行動政大 App → NAMI → 成績查看（線上成績查詢）。2. 學生請假：行動政大 App → NAMI → 學生請假（請假查詢功能）→ 填寫所需資料。3. 查課表：行動政大 App → 我的課表。",
+      "fetch": false
+    },
+    {
+      "id": "source_directory",
+      "category": "directory",
+      "title_en": "NCCU Service Directory (official pages and tools)",
+      "title_zh": "政大服務與官方連結導覽",
+      "url_en": null,
+      "url_zh": null,
+      "fallback_translate_from_zh": false,
+      "fetch": false
+    }
+  ],
+  "_help": "Fields starting with unverified_ are links nobody has opened yet; the app ignores them. Run the 'check links' cell in NCCU_helper_build_database.ipynb to test them."
+}
